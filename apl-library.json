@@ -3,7 +3,7 @@
  "package": "cashews",
  "version": "1.0.0",
  "title": "مكتبة cashews للغة APL",
- "description": "مكتبة cashews للغة APL. كلمات عربية للغة APL تلف حزمة cashews.",
+ "description": "أدوات تخزين مؤقت غير متزامنة بأسماء عربية: المعاملات، والحذف، وإغلاق الخلفية.",
  "entry": "cashews_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
